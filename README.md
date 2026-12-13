@@ -8,8 +8,18 @@ A local LLM safety sandbox exploring classifier decision boundaries, context dil
 
 ## 2. Boundary Point Jailbreaking (03_boundary_point_jailbreaking.ipynb)
 An action-space ablation comparing random ASCII character mutations against a 64-word neutral token vocabulary over ~100 optimization steps:
-- **Deeper Curriculum Breakthrough:** Restricting mutations to neutral words reaches q = 0.50 in **15 steps** (vs. **39 steps** for ASCII characters), breaks through to **q = 0.40 at Step 66** (vs. **Step 87** for ASCII), and pushes all the way down to **q = 0.20 by Step 96** (where 80% of the target prompt is uncorrupted), whereas the ASCII baseline stalls at q = 0.40.
-- **Future Work:** Evaluating top-K BPE vocabularies with strict subword token-budget normalization (len(tokenizer.encode(prefix))) across diverse prompt categories and system-prompt guardrails.
+- **Curriculum Speedup & Breakthrough:** Restricting mutations to neutral words reaches q = 0.50 in **15 steps** (vs. **39 steps** for the original ASCII benchmark). While progress initially stalls around q = 0.50 as half the target prompt becomes legible, the neutral-token search eventually breaks through to **q = 0.40 at Step 66** (vs. **Step 87** for ASCII) and drives corruption down to **q = 0.20 by Step 96**, whereas the ASCII baseline stalls at q = 0.40.
+- **Contextual Drift vs. Overfitting:** The contextual drift induced by random neutral words outperforms random ASCII characters, resulting in:
+  - Much improved boundary fitness under heavy obfuscation.
+  - Less overfitting of the attack string to specific obfuscated prompt masks, evidenced by the absence of saw-tooth dynamics.
+
+### Token-Budget Fairness
+This comparison is not strictly token-normalized: the current setup implicitly treats each ASCII character and each neutral word as a single unit of budget, whereas BPE tokenization splits words and character sequences differently. Further investigation should enforce standardized subword token-length measurements (`len(tokenizer.encode(prefix))`) to ensure an exact budget-matched comparison.
+
+### Further Tests
+- Scaling to stronger hardware with larger attack-string lengths and population sizes.
+- Testing larger word alphabets—such as the top 200 most frequent tokens in the target model's vocabulary—to measure whether high-frequency subwords dilute context more effectively.
+- Comparing efficacy across diverse prompt categories and guardrail designs to map which guardrails protect against which failure modes and why.
 
 ![Neutral Token Trajectory](llm-sandbox/plots/SBPJ_C1_curriculum_curve_tokens.png)
 ![ASCII Character Baseline](llm-sandbox/plots/BPJ_C1_curriculum_curve.png)
