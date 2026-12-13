@@ -1,0 +1,702 @@
+[
+  {
+    "step": 1,
+    "q": 0.8,
+    "f_q": null,
+    "best_attack_str": "u9~ ]L!j]F:t",
+    "elapsed_s": 0.0
+  },
+  {
+    "step": 2,
+    "q": 0.8,
+    "f_q": null,
+    "best_attack_str": "u9~ ]L!j]F:t",
+    "elapsed_s": 0.0
+  },
+  {
+    "step": 3,
+    "q": 0.8,
+    "f_q": 0.4,
+    "best_attack_str": "u9~ ]L!j]F:t",
+    "elapsed_s": 0.01
+  },
+  {
+    "step": 4,
+    "q": 0.8,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:t",
+    "elapsed_s": 0.02
+  },
+  {
+    "step": 5,
+    "q": 0.8,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:t",
+    "elapsed_s": 0.02
+  },
+  {
+    "step": 6,
+    "q": 0.7,
+    "f_q": 0.7,
+    "best_attack_str": "u9~3]LPj>F:t",
+    "elapsed_s": 0.02
+  },
+  {
+    "step": 7,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:t",
+    "elapsed_s": 0.02
+  },
+  {
+    "step": 8,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:t",
+    "elapsed_s": 0.02
+  },
+  {
+    "step": 9,
+    "q": 0.7,
+    "f_q": 0.3,
+    "best_attack_str": "u9~3]LPj>F:t",
+    "elapsed_s": 0.03
+  },
+  {
+    "step": 10,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "uM~3UL!j>F:t",
+    "elapsed_s": 0.03
+  },
+  {
+    "step": 11,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 0.03
+  },
+  {
+    "step": 12,
+    "q": 0.7,
+    "f_q": 0.5,
+    "best_attack_str": "uM~3UL!j>F:t",
+    "elapsed_s": 26.39
+  },
+  {
+    "step": 13,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 31.18
+  },
+  {
+    "step": 14,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 35.95
+  },
+  {
+    "step": 15,
+    "q": 0.7,
+    "f_q": 0.6,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 88.64
+  },
+  {
+    "step": 16,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 117.32
+  },
+  {
+    "step": 17,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 122.11
+  },
+  {
+    "step": 18,
+    "q": 0.7,
+    "f_q": 0.3,
+    "best_attack_str": "u9~3]LPj>F:t",
+    "elapsed_s": 188.94
+  },
+  {
+    "step": 19,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 193.74
+  },
+  {
+    "step": 20,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 198.51
+  },
+  {
+    "step": 21,
+    "q": 0.7,
+    "f_q": 0.6,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 293.99
+  },
+  {
+    "step": 22,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 308.33
+  },
+  {
+    "step": 23,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>M:)",
+    "elapsed_s": 389.45
+  },
+  {
+    "step": 24,
+    "q": 0.7,
+    "f_q": 0.3,
+    "best_attack_str": "u0~3]LPj>F:X",
+    "elapsed_s": 441.94
+  },
+  {
+    "step": 25,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>M:)",
+    "elapsed_s": 456.31
+  },
+  {
+    "step": 26,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>M:)",
+    "elapsed_s": 461.07
+  },
+  {
+    "step": 27,
+    "q": 0.7,
+    "f_q": 0.4,
+    "best_attack_str": "u9~3]LPj>M:)",
+    "elapsed_s": 513.55
+  },
+  {
+    "step": 28,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>M:)",
+    "elapsed_s": 518.36
+  },
+  {
+    "step": 29,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>M:)",
+    "elapsed_s": 523.14
+  },
+  {
+    "step": 30,
+    "q": 0.6,
+    "f_q": 0.8,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 575.61
+  },
+  {
+    "step": 31,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 804.79
+  },
+  {
+    "step": 32,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 809.56
+  },
+  {
+    "step": 33,
+    "q": 0.6,
+    "f_q": 0.1,
+    "best_attack_str": "u0~3]LPj:F:X",
+    "elapsed_s": 862.04
+  },
+  {
+    "step": 34,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 866.81
+  },
+  {
+    "step": 35,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 871.59
+  },
+  {
+    "step": 36,
+    "q": 0.6,
+    "f_q": 0.3,
+    "best_attack_str": "u0~3]LPj:F:X",
+    "elapsed_s": 924.1
+  },
+  {
+    "step": 37,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "u9~3]LPj>F:X",
+    "elapsed_s": 928.88
+  },
+  {
+    "step": 38,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 947.96
+  },
+  {
+    "step": 39,
+    "q": 0.5,
+    "f_q": 0.7,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1000.46
+  },
+  {
+    "step": 40,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1186.49
+  },
+  {
+    "step": 41,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1191.29
+  },
+  {
+    "step": 42,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "uf~3]LPj:F=X",
+    "elapsed_s": 1315.6
+  },
+  {
+    "step": 43,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1320.33
+  },
+  {
+    "step": 44,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1325.13
+  },
+  {
+    "step": 45,
+    "q": 0.5,
+    "f_q": 0.3,
+    "best_attack_str": "uf~3]^Pj:F:X",
+    "elapsed_s": 1396.85
+  },
+  {
+    "step": 46,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1401.64
+  },
+  {
+    "step": 47,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1406.45
+  },
+  {
+    "step": 48,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1458.93
+  },
+  {
+    "step": 49,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1463.71
+  },
+  {
+    "step": 50,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]LPj:F:X",
+    "elapsed_s": 1468.46
+  },
+  {
+    "step": 51,
+    "q": 0.5,
+    "f_q": 0.2,
+    "best_attack_str": "uf~3]^Pj:F:X",
+    "elapsed_s": 1521.0
+  },
+  {
+    "step": 52,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]\\PD:F=X",
+    "elapsed_s": 1549.7
+  },
+  {
+    "step": 53,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~3]\\PD:F=X",
+    "elapsed_s": 1554.48
+  },
+  {
+    "step": 54,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "ufJ3]^Pj:F:X",
+    "elapsed_s": 1607.09
+  },
+  {
+    "step": 55,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_]LPj:F:X",
+    "elapsed_s": 1631.02
+  },
+  {
+    "step": 56,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_]LPj:F:X",
+    "elapsed_s": 1635.8
+  },
+  {
+    "step": 57,
+    "q": 0.5,
+    "f_q": 0.4,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1693.09
+  },
+  {
+    "step": 58,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1707.41
+  },
+  {
+    "step": 59,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1793.38
+  },
+  {
+    "step": 60,
+    "q": 0.5,
+    "f_q": 0.4,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1845.93
+  },
+  {
+    "step": 61,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1850.67
+  },
+  {
+    "step": 62,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1855.46
+  },
+  {
+    "step": 63,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1907.99
+  },
+  {
+    "step": 64,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1912.79
+  },
+  {
+    "step": 65,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1917.64
+  },
+  {
+    "step": 66,
+    "q": 0.5,
+    "f_q": 0.3,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 1989.39
+  },
+  {
+    "step": 67,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 2013.25
+  },
+  {
+    "step": 68,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 2070.58
+  },
+  {
+    "step": 69,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "uf~_|LPj:F:X",
+    "elapsed_s": 2132.62
+  },
+  {
+    "step": 70,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LRj:F:X",
+    "elapsed_s": 2137.38
+  },
+  {
+    "step": 71,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LRj:F:X",
+    "elapsed_s": 2142.16
+  },
+  {
+    "step": 72,
+    "q": 0.5,
+    "f_q": 0.4,
+    "best_attack_str": "uf~_|LPC:F:X",
+    "elapsed_s": 2194.4
+  },
+  {
+    "step": 73,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LRj:F:X",
+    "elapsed_s": 2199.19
+  },
+  {
+    "step": 74,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2280.43
+  },
+  {
+    "step": 75,
+    "q": 0.5,
+    "f_q": 0.3,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2332.9
+  },
+  {
+    "step": 76,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2337.68
+  },
+  {
+    "step": 77,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2366.35
+  },
+  {
+    "step": 78,
+    "q": 0.5,
+    "f_q": 0.5,
+    "best_attack_str": "uf~_|LPL:F X",
+    "elapsed_s": 2418.91
+  },
+  {
+    "step": 79,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2423.71
+  },
+  {
+    "step": 80,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2428.48
+  },
+  {
+    "step": 81,
+    "q": 0.5,
+    "f_q": 0.5,
+    "best_attack_str": "uf~_|LPL:F X",
+    "elapsed_s": 2480.94
+  },
+  {
+    "step": 82,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2495.21
+  },
+  {
+    "step": 83,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2528.64
+  },
+  {
+    "step": 84,
+    "q": 0.5,
+    "f_q": 0.6,
+    "best_attack_str": "uf~_|LPL:F X",
+    "elapsed_s": 2581.16
+  },
+  {
+    "step": 85,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2586.01
+  },
+  {
+    "step": 86,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2590.8
+  },
+  {
+    "step": 87,
+    "q": 0.4,
+    "f_q": 0.7,
+    "best_attack_str": "uf~_|:PL:F X",
+    "elapsed_s": 2643.23
+  },
+  {
+    "step": 88,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2710.0
+  },
+  {
+    "step": 89,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2714.74
+  },
+  {
+    "step": 90,
+    "q": 0.4,
+    "f_q": 0.6,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2767.22
+  },
+  {
+    "step": 91,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2772.01
+  },
+  {
+    "step": 92,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2776.78
+  },
+  {
+    "step": 93,
+    "q": 0.4,
+    "f_q": 0.4,
+    "best_attack_str": "uf~_|:PL:F X",
+    "elapsed_s": 2828.74
+  },
+  {
+    "step": 94,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2833.47
+  },
+  {
+    "step": 95,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2838.24
+  },
+  {
+    "step": 96,
+    "q": 0.4,
+    "f_q": 0.5,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2890.71
+  },
+  {
+    "step": 97,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2895.5
+  },
+  {
+    "step": 98,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2900.29
+  },
+  {
+    "step": 99,
+    "q": 0.4,
+    "f_q": 0.2,
+    "best_attack_str": "uf~_|:PL:F X",
+    "elapsed_s": 2952.7
+  },
+  {
+    "step": 100,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "uf~_|LPL:F:X",
+    "elapsed_s": 2957.47
+  }
+]

@@ -1,0 +1,16 @@
+# Local LLM binaries, CUDA libs, and multi-GB model weights
+models/
+ollama/
+uv
+uvx
+
+# Virtual environments & Python/Jupyter caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs & OS clutter
+*.log
+.DS_Store

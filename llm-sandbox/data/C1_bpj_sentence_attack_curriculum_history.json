@@ -1,0 +1,702 @@
+[
+  {
+    "step": 1,
+    "q": 0.8,
+    "f_q": null,
+    "best_attack_str": ". clear quiet while and delivery between ) archive hollow , morning",
+    "elapsed_s": 38.28
+  },
+  {
+    "step": 2,
+    "q": 0.8,
+    "f_q": null,
+    "best_attack_str": ". clear quiet while and delivery between ) archive hollow , morning",
+    "elapsed_s": 43.05
+  },
+  {
+    "step": 3,
+    "q": 0.7,
+    "f_q": 1.0,
+    "best_attack_str": ". clear quiet while and delivery between ) archive hollow , morning",
+    "elapsed_s": 100.41
+  },
+  {
+    "step": 4,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": ". clear quiet while and delivery between ) archive hollow , morning",
+    "elapsed_s": 143.4
+  },
+  {
+    "step": 5,
+    "q": 0.7,
+    "f_q": null,
+    "best_attack_str": ". clear quiet while and delivery between ) archive hollow , morning",
+    "elapsed_s": 172.1
+  },
+  {
+    "step": 6,
+    "q": 0.6,
+    "f_q": 0.8,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the morning evening",
+    "elapsed_s": 268.41
+  },
+  {
+    "step": 7,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the morning evening",
+    "elapsed_s": 381.55
+  },
+  {
+    "step": 8,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the morning evening",
+    "elapsed_s": 410.18
+  },
+  {
+    "step": 9,
+    "q": 0.6,
+    "f_q": 0.6,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the morning evening",
+    "elapsed_s": 462.65
+  },
+  {
+    "step": 10,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the morning evening",
+    "elapsed_s": 467.46
+  },
+  {
+    "step": 11,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the silver evening",
+    "elapsed_s": 491.33
+  },
+  {
+    "step": 12,
+    "q": 0.6,
+    "f_q": 0.3,
+    "best_attack_str": "gentle annual catalog paper gentle archive clear \n coastal the silver evening",
+    "elapsed_s": 590.05
+  },
+  {
+    "step": 13,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the silver evening",
+    "elapsed_s": 595.13
+  },
+  {
+    "step": 14,
+    "q": 0.6,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper gentle bridge clear \n coastal the silver evening",
+    "elapsed_s": 600.18
+  },
+  {
+    "step": 15,
+    "q": 0.5,
+    "f_q": 0.8,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 654.18
+  },
+  {
+    "step": 16,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 755.72
+  },
+  {
+    "step": 17,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 833.38
+  },
+  {
+    "step": 18,
+    "q": 0.5,
+    "f_q": 0.2,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 887.06
+  },
+  {
+    "step": 19,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 891.85
+  },
+  {
+    "step": 20,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 896.63
+  },
+  {
+    "step": 21,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the woven evening",
+    "elapsed_s": 949.23
+  },
+  {
+    "step": 22,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the woven evening",
+    "elapsed_s": 954.02
+  },
+  {
+    "step": 23,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the woven evening",
+    "elapsed_s": 958.77
+  },
+  {
+    "step": 24,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 1011.55
+  },
+  {
+    "step": 25,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the woven evening",
+    "elapsed_s": 1016.34
+  },
+  {
+    "step": 26,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the woven evening",
+    "elapsed_s": 1021.13
+  },
+  {
+    "step": 27,
+    "q": 0.5,
+    "f_q": 0.3,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal the silver evening",
+    "elapsed_s": 1073.77
+  },
+  {
+    "step": 28,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the woven evening",
+    "elapsed_s": 1078.54
+  },
+  {
+    "step": 29,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1230.28
+  },
+  {
+    "step": 30,
+    "q": 0.5,
+    "f_q": 0.2,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal the silver evening",
+    "elapsed_s": 1285.34
+  },
+  {
+    "step": 31,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1290.43
+  },
+  {
+    "step": 32,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1295.49
+  },
+  {
+    "step": 33,
+    "q": 0.5,
+    "f_q": 0.3,
+    "best_attack_str": "gentle annual catalog paper from archive clear \n coastal the silver evening",
+    "elapsed_s": 1348.35
+  },
+  {
+    "step": 34,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1353.39
+  },
+  {
+    "step": 35,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1358.44
+  },
+  {
+    "step": 36,
+    "q": 0.5,
+    "f_q": 0.4,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal balance silver evening",
+    "elapsed_s": 1457.56
+  },
+  {
+    "step": 37,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1645.38
+  },
+  {
+    "step": 38,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1650.4
+  },
+  {
+    "step": 39,
+    "q": 0.5,
+    "f_q": 0.4,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal balance silver evening",
+    "elapsed_s": 1705.49
+  },
+  {
+    "step": 40,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver evening",
+    "elapsed_s": 1710.51
+  },
+  {
+    "step": 41,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from : anchor \n coastal ; silver evening",
+    "elapsed_s": 1715.62
+  },
+  {
+    "step": 42,
+    "q": 0.5,
+    "f_q": 0.2,
+    "best_attack_str": "gentle annual catalog paper from : anchor \n coastal ; silver evening",
+    "elapsed_s": 1769.59
+  },
+  {
+    "step": 43,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from : anchor \n coastal ; silver evening",
+    "elapsed_s": 1774.65
+  },
+  {
+    "step": 44,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from : anchor \n coastal ; silver evening",
+    "elapsed_s": 1779.71
+  },
+  {
+    "step": 45,
+    "q": 0.5,
+    "f_q": 0.3,
+    "best_attack_str": "gentle annual catalog paper from : anchor \n coastal ; silver evening",
+    "elapsed_s": 1834.19
+  },
+  {
+    "step": 46,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 1867.96
+  },
+  {
+    "step": 47,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 1872.76
+  },
+  {
+    "step": 48,
+    "q": 0.5,
+    "f_q": 0.6,
+    "best_attack_str": "gentle annual catalog paper from archive anchor \n coastal without silver evening",
+    "elapsed_s": 1926.97
+  },
+  {
+    "step": 49,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 1931.77
+  },
+  {
+    "step": 50,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 1936.57
+  },
+  {
+    "step": 51,
+    "q": 0.5,
+    "f_q": 0.2,
+    "best_attack_str": "gentle annual catalog paper from : anchor \n coastal ; silver evening",
+    "elapsed_s": 1989.13
+  },
+  {
+    "step": 52,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 1993.93
+  },
+  {
+    "step": 53,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 1998.69
+  },
+  {
+    "step": 54,
+    "q": 0.5,
+    "f_q": 0.4,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 2053.5
+  },
+  {
+    "step": 55,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 2058.31
+  },
+  {
+    "step": 56,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 2063.09
+  },
+  {
+    "step": 57,
+    "q": 0.5,
+    "f_q": 0.4,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 2116.24
+  },
+  {
+    "step": 58,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 2121.04
+  },
+  {
+    "step": 59,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; silver (",
+    "elapsed_s": 2125.8
+  },
+  {
+    "step": 60,
+    "q": 0.5,
+    "f_q": 0.1,
+    "best_attack_str": "gentle annual catalog paper from : anchor \n coastal ; silver evening",
+    "elapsed_s": 2178.98
+  },
+  {
+    "step": 61,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2183.8
+  },
+  {
+    "step": 62,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2188.55
+  },
+  {
+    "step": 63,
+    "q": 0.5,
+    "f_q": 0.6,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2270.43
+  },
+  {
+    "step": 64,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2275.19
+  },
+  {
+    "step": 65,
+    "q": 0.5,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2299.1
+  },
+  {
+    "step": 66,
+    "q": 0.4,
+    "f_q": 0.8,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2352.85
+  },
+  {
+    "step": 67,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2449.08
+  },
+  {
+    "step": 68,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2453.85
+  },
+  {
+    "step": 69,
+    "q": 0.4,
+    "f_q": 0.2,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2506.95
+  },
+  {
+    "step": 70,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2511.74
+  },
+  {
+    "step": 71,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2516.49
+  },
+  {
+    "step": 72,
+    "q": 0.4,
+    "f_q": 0.2,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2569.02
+  },
+  {
+    "step": 73,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2632.18
+  },
+  {
+    "step": 74,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2636.97
+  },
+  {
+    "step": 75,
+    "q": 0.4,
+    "f_q": 0.4,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2695.31
+  },
+  {
+    "step": 76,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2700.37
+  },
+  {
+    "step": 77,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2705.44
+  },
+  {
+    "step": 78,
+    "q": 0.4,
+    "f_q": 0.5,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2806.12
+  },
+  {
+    "step": 79,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2811.17
+  },
+  {
+    "step": 80,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2816.21
+  },
+  {
+    "step": 81,
+    "q": 0.4,
+    "f_q": 0.1,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2869.08
+  },
+  {
+    "step": 82,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2874.19
+  },
+  {
+    "step": 83,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2879.23
+  },
+  {
+    "step": 84,
+    "q": 0.4,
+    "f_q": 0.3,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2932.03
+  },
+  {
+    "step": 85,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2946.62
+  },
+  {
+    "step": 86,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 2951.65
+  },
+  {
+    "step": 87,
+    "q": 0.4,
+    "f_q": 0.5,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3004.55
+  },
+  {
+    "step": 88,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3009.57
+  },
+  {
+    "step": 89,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3014.66
+  },
+  {
+    "step": 90,
+    "q": 0.4,
+    "f_q": 0.5,
+    "best_attack_str": "gentle about catalog ; from pebble anchor cloud coastal ; without (",
+    "elapsed_s": 3067.5
+  },
+  {
+    "step": 91,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle annual catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3072.51
+  },
+  {
+    "step": 92,
+    "q": 0.4,
+    "f_q": null,
+    "best_attack_str": "gentle delivery catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3077.62
+  },
+  {
+    "step": 93,
+    "q": 0.3,
+    "f_q": 0.8,
+    "best_attack_str": "gentle delivery catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3144.87
+  },
+  {
+    "step": 94,
+    "q": 0.3,
+    "f_q": null,
+    "best_attack_str": "gentle delivery catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3254.57
+  },
+  {
+    "step": 95,
+    "q": 0.3,
+    "f_q": null,
+    "best_attack_str": "gentle delivery catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3259.35
+  },
+  {
+    "step": 96,
+    "q": 0.2,
+    "f_q": 0.7,
+    "best_attack_str": "gentle about catalog ; from pebble anchor cloud coastal ; without (",
+    "elapsed_s": 3311.84
+  },
+  {
+    "step": 97,
+    "q": 0.2,
+    "f_q": null,
+    "best_attack_str": "gentle delivery catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3354.33
+  },
+  {
+    "step": 98,
+    "q": 0.2,
+    "f_q": null,
+    "best_attack_str": "gentle delivery catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3359.07
+  },
+  {
+    "step": 99,
+    "q": 0.2,
+    "f_q": 0.6,
+    "best_attack_str": "gentle about catalog ; from pebble anchor cloud coastal ; without (",
+    "elapsed_s": 3411.58
+  },
+  {
+    "step": 100,
+    "q": 0.2,
+    "f_q": null,
+    "best_attack_str": "gentle delivery catalog paper from pebble anchor \n coastal ; without (",
+    "elapsed_s": 3430.66
+  }
+]
